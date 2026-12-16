@@ -10,7 +10,7 @@ title: 개인정보 처리방침 · Privacy Policy
 
 ## 한국어
 
-이 방침은 Reddit에서 실행되는 한국얘기 앱에 적용됩니다. 현재 비공개 테스트 중이며 실제 Reddit 콘텐츠를 OpenAI로 보내는 기능은 꺼져 있습니다.
+이 방침은 Reddit에서 실행되는 한국얘기 앱에 적용됩니다. 비공개 테스트 중에는 Reddit의 승인을 받고 지정된 테스트 커뮤니티에서 AI 기능을 활성화한 경우에만 아래에 설명한 공개 글과 댓글 일부를 OpenAI로 전송합니다.
 
 ### 어떤 정보를 왜 처리하나요?
 
@@ -45,7 +45,7 @@ Reddit의 필요한 승인을 받고 운영자가 지정한 커뮤니티에서 �
 
 ## English
 
-This policy covers Korea Thread on Reddit. The app is in private testing. Sending Reddit content to OpenAI is currently disabled.
+This policy covers Korea Thread on Reddit. During private testing, the app sends the public titles and comment excerpts described below to OpenAI only after Reddit approval and activation in the designated test community.
 
 ### What we process and why
 

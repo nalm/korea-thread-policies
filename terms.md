@@ -18,7 +18,7 @@ title: 이용약관 · Terms of Use
 
 앱은 최근 7일 이내 검색된 공개 글 중 레딧 점수와 댓글 수의 상대 순위에 같은 비중을 두어 종합 최대 20개, 분야별 최대 5개를 소개합니다. 한국 시각 매일 오후 2시 갱신을 목표로 합니다. 검색 누락, 원문 변경, 서비스 장애로 글 수와 갱신 시각이 달라질 수 있습니다. 선정 결과를 Reddit 전체의 여론으로 해석하지 마세요.
 
-현재는 원제와 인기 지표를 제공합니다. Reddit의 필요한 승인을 받은 후 지정된 커뮤니티에서 AI 기능을 켜면 한국어 제목과 일부 댓글에 근거한 한 줄 소개가 표시될 수 있습니다. AI 표시는 자동 작성된 문구를 뜻합니다. 번역이나 요약에 오류가 있을 수 있으니 원문과 전체 댓글에서 맥락을 확인하세요.
+기본 목록에는 원제와 인기 지표가 표시됩니다. Reddit이 앱을 승인하고 지정 커뮤니티에서 AI 기능이 활성화된 뒤에는 한국어 제목과 일부 댓글에 근거한 한 줄 소개가 표시될 수 있습니다. AI 표시는 자동 작성된 문구를 뜻합니다. 번역이나 요약에 오류가 있을 수 있으니 원문과 전체 댓글에서 맥락을 확인하세요.
 
 ### 권리와 이용 규칙
 
@@ -40,7 +40,7 @@ Korea Thread is a free Reddit app for discovering public discussions about Korea
 
 The app ranks public posts from the past seven days found by its searches. It weights relative rankings for Reddit score and comment count equally and shows up to 20 posts overall and five per category. We aim to refresh daily at 2 p.m. Korea Standard Time. Search gaps, changes to sources and outages may affect coverage and timing. These selections cannot establish what Reddit as a whole thinks.
 
-The app currently shows original titles and engagement metrics. After the required Reddit approvals, we may enable AI-generated Korean titles and short descriptions based on selected comments in a designated community. The AI label identifies generated text. Translations and summaries can be inaccurate. Follow the link to the original discussion for context.
+The default view shows original titles and engagement metrics. After the required Reddit approvals and activation in the designated community, the app may display Korean titles and short descriptions based on selected comments. The AI label identifies generated text. Translations and summaries can be inaccurate. Follow the link to the original discussion for context.
 
 ### Rights and conduct
 
